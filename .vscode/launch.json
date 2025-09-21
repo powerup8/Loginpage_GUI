@@ -1,0 +1,21 @@
+{
+// A list of launch configurations, which are like presets for running and debugging your code.
+"configurations": [
+{
+// The type of debugger to use. 'java' for a Java application.
+"type": "java",
+// The name that will appear in the Run and Debug dropdown menu.
+"name": "Launch WebServer",
+// The type of request. 'launch' means to start the application.
+"request": "launch",
+// The main class that contains the main method.
+"mainClass": "WebServer",
+// The name of the project this configuration belongs to.
+"projectName": "Project",
+// Specify the classpath to include the MySQL Connector JAR file.
+// This tells the Java runtime where to find the necessary database driver.
+// NOTE: Please ensure the path to your JAR file is correct.
+"vmArgs": "-Djava.library.path=C:/Users/PAVANI/Downloads/mysql-connector-java-5.1.38.jar"
+}
+]
+}
